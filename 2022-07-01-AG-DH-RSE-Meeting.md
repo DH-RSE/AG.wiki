@@ -1,5 +1,3 @@
-# 2022-07-01 AG DH-RSE Meeting
-
 Zeit: 15:00 - 17:00 Uhr
 
 ## Agenda
