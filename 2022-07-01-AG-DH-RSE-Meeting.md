@@ -13,9 +13,9 @@ Zeit: 15:00 - 17:00 Uhr
 - Rezensionen, z.B. in RIDE oder CKIT
 - Vorstellung einer Beispiel-Rezension
 - Diskussion von Kriterien, z.B.:
- * "Handreichung zur Rezension von Forschungssoftware in der Archäologie und den Altertumswissenschaften", https://doi.org/10.11588/ai.2020.1.81422
- * "Criteria for Reviewing Tools and Environments for Digital Scholarly Editing", https://www.i-d-e.de/publikationen/weitereschriften/criteria-tools-version-1/
- * Autor/innenrichtlinien CKIT, https://journals.ub.uni-heidelberg.de/index.php/ckit/about/submissions
+  * "Handreichung zur Rezension von Forschungssoftware in der Archäologie und den Altertumswissenschaften", https://doi.org/10.11588/ai.2020.1.81422
+  * "Criteria for Reviewing Tools and Environments for Digital Scholarly Editing", https://www.i-d-e.de/publikationen/weitereschriften/criteria-tools-version-1/
+  * Autor/innenrichtlinien CKIT, https://journals.ub.uni-heidelberg.de/index.php/ckit/about/submissions
 - Überlegung: Mitwirkung der AG? (wer mag eine Rezension schreiben)
 
 ### 3. Sonstiges
