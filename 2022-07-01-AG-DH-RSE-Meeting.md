@@ -5,6 +5,8 @@ Zeit: 15:00 - 17:00 Uhr
 ### 1. Berichte aus der AG
 - Was gibt es Neues im Bereich DH-RSE?
 - z.B. Berichte von Veranstaltungen
+  * Festveranstaltung 20 Jahre TELOTA vom 22.6.22 u.a. mit einem Panel "Engineered Humanities: Rolle, Reputation und Rezeption von Forschungssoftwareentwicklung in den Digital Humanities", siehe Programm: https://www.bbaw.de/veranstaltungen/veranstaltung-20-jahre-telota
+  * Uni Rostock, Diskussionsrunde zu "Digital Humanities: Nachhaltigkeit von Daten und Software", siehe: https://www.iuk-verbund.uni-rostock.de/forschung-und-lehre/aktivitaeten/thementage/27-thementag-digital-humanities-nachhaltigkeit-von-daten-und-software/
 - Kontakt zu anderen Intiativen
 
 
@@ -18,4 +20,11 @@ Zeit: 15:00 - 17:00 Uhr
   * Autor/innenrichtlinien CKIT, https://journals.ub.uni-heidelberg.de/index.php/ckit/about/submissions
 - Überlegung: Mitwirkung der AG? (wer mag eine Rezension schreiben)
 
-### 3. Sonstiges
+### 3. Call for Papers DHd 2023
+- Deadline 3.8.22
+- Konferenz in Trier, 13.-17.3.23
+- https://dhd2023.dig-hum.de/index.php/cfp/
+- "Jede Arbeitsgruppe des DHd hat darüber hinaus die Möglichkeit zu einer zusätzlichen Einreichung (Workshop, Panel, Poster), die als solche gekennzeichnet werden muss."
+- Möchte die AG einen Beitrag einreichen?
+
+### 4. Sonstiges
