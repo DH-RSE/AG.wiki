@@ -4,6 +4,8 @@ Zeit: 15:00 - 17:00 Uhr
 
 ### 1. Berichte aus der AG
 - Was gibt es Neues im Bereich DH-RSE?
+  * Website der AG überarbeitet
+  * neue Einträge in [Zotero-Bibliographie](https://www.zotero.org/groups/4695053/dh-rse), z. B. [FAIR Principles for Research Software version 1.0. (FAIR4RS Principle](https://www.zotero.org/groups/4695053/dh-rse/items/itemKey/KLHATQM4)
 - z.B. Berichte von Veranstaltungen
   * Festveranstaltung 20 Jahre TELOTA vom 22.6.22 u.a. mit einem Panel "Engineered Humanities: Rolle, Reputation und Rezeption von Forschungssoftwareentwicklung in den Digital Humanities", siehe Programm: https://www.bbaw.de/veranstaltungen/veranstaltung-20-jahre-telota
   * Uni Rostock, Diskussionsrunde zu "Digital Humanities: Nachhaltigkeit von Daten und Software", siehe: https://www.iuk-verbund.uni-rostock.de/forschung-und-lehre/aktivitaeten/thementage/27-thementag-digital-humanities-nachhaltigkeit-von-daten-und-software/
