@@ -28,3 +28,4 @@ Zeit: 15:00 - 17:00 Uhr
 - Möchte die AG einen Beitrag einreichen?
 
 ### 4. Sonstiges
+- nächster Termin: turnusmäßig am 02.09., vllt. aber besser in 3 Monaten am 07.10.?
