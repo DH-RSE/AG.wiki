@@ -28,4 +28,5 @@ Zeit: 15:00 - 17:00 Uhr
 - Möchte die AG einen Beitrag einreichen?
 
 ### 4. Sonstiges
+- Anmerkung zum Forum "(Weiter-)Entwicklung der Research Tools & Data Services in NFDI4Culture" (s.a. Ankündigung in Mailingliste)
 - nächster Termin: turnusmäßig am 02.09., vllt. aber besser in 3 Monaten am 07.10.?
