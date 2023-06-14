@@ -1,6 +1,6 @@
 Zeit: 10:00 - 10:45
 
-1. Berichte aus der AG
+## 1. Berichte aus der AG
 
 - DH Tech Meeting - Code Reviews
   - ähnliche Probleme im intern. Kontext
@@ -11,7 +11,7 @@ Zeit: 10:00 - 10:45
   - White Paper
   - wer noch mitschreiben möchte, gerne kurz bei der AG melden (das Paper ist im Prozess der Ausformulierung)
 
-2. Planung künftiger Aktivitäten 
+## 2. Planung künftiger Aktivitäten 
 
 (vgl. auch Protokoll des AG-Treffens bei der DHd 2023 - https://github.com/DH-RSE/AG/wiki/2023-03-16-AG-DH-RSE-Meeting). 
 
@@ -29,6 +29,6 @@ Zeit: 10:00 - 10:45
 
 - Ideen für Software bzw. Request for Comments als Format der AG-internen Kommunikation; Kuratieren von Weiterbildungsressourcen im Bereich RSE; Ideen für Förderprogramme entwickeln
 
-3. Verschiedenes
+## 3. Verschiedenes
 
 - Feedback zu Terminfindungen für AG-Treffen: lieber ein Doodle als festen Termin.
