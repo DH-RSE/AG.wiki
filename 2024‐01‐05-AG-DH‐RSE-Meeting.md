@@ -61,6 +61,9 @@ Zeit: 11:00 - 12:00
 ## Planung künftiger Aktivitäten
 
 **White Paper**
+* Convener informieren noch einmal die ganze AG per Email über den White Paper-Entwurf
+* Abstimmung über Chat-Kanal zum White Paper (wer möchte noch mitschreiben? wer arbeitet gerade an welchem Abschnitt?), ggf. dann auch Extratreffen mit White-Paper-Gruppe
+* Ziel: bei ZfdG als Working Paper einreichen
 
 **Nächstes Treffen**
 
