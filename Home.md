@@ -5,6 +5,10 @@ Website: https://dh-rse.github.io/
 
 ### Meetings
 
+**2024-01-05 AG DH-RSE Meeting (online)**
+
+- [Protokoll](https://github.com/DH-RSE/AG/wiki/2024%E2%80%9001%E2%80%9005-AG-DH%E2%80%90RSE-Meeting)
+
 **2023-06-13 AG DH-RSE Meeting (online)**
 
 - [Protokoll](https://github.com/DH-RSE/AG/wiki/2023-06-13-AG-DH-RSE-Meeting)
